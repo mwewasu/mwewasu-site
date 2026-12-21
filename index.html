@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10150F" media="(prefers-color-scheme: dark)">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mwewa Su – I build things</title>
 <meta name="description" content="Mwewa Su is a technologist, strategist and writer. Home of MS Consulting, Curious Bloomers, a village banking app and more.">
@@ -13,8 +16,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=DM+Sans:wght@400;500;700&amp;family=Caveat:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F5F5F5}
-a{color:#285337}a:hover{color:#285337}
+:root{--bg:#F5F5F5;--card:#FFFFFF;--soft:#D9D9D9;--ink:#285337;--text:#343434;--hl:#B4E33F;--frame:#D9D9D9;color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+ :root{--bg:#10150F;--card:#182017;--soft:#243024;--ink:#C9E58A;--text:#E4E8DF;--hl:#3D6B2C;--frame:#D5DEC9}
+ .flt[aria-pressed=true]{background:#C9E58A!important;color:#10150F!important;border-color:#C9E58A!important}
+}
+
+body{margin:0;background:var(--bg);color:var(--text)}
+a{color:var(--ink)}a:hover{color:var(--ink)}
 .f{font-family:Gloock,Georgia,serif;font-weight:400}
 .hand{font-family:Caveat,'Comic Sans MS',cursive;font-weight:600;letter-spacing:.01em}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
@@ -24,7 +33,7 @@ a{color:#285337}a:hover{color:#285337}
 .tilt{transition:transform .35s cubic-bezier(.2,.7,.2,1)}.tilt:hover{transform:rotate(0deg) translateY(-6px)!important}
 @media (prefers-reduced-motion:reduce){.up,.sticker{animation:none!important}}
 
-.flt{font:700 15px "DM Sans",sans-serif;padding:11px 18px;min-height:44px;border-radius:999px;border:2px solid #285337;cursor:pointer;background:transparent;color:#285337}
+.flt{font:700 15px "DM Sans",sans-serif;padding:11px 18px;min-height:44px;border-radius:999px;border:2px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink)}
 .flt[aria-pressed=true]{background:#285337;color:#F5F5F5}
 .card[hidden],.ev[hidden]{display:none!important}
 .ev.sep{border-bottom:1px solid #B4E33F}
@@ -39,7 +48,7 @@ html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
-<div style="font-family:'DM Sans',system-ui,sans-serif;color:#343434;background:#F5F5F5;min-height:100vh;overflow-x:clip">
+<div style="font-family:'DM Sans',system-ui,sans-serif;color:var(--text);background:var(--bg);min-height:100vh;overflow-x:clip">
 
 <nav style="max-width:1200px;margin:0 auto;padding:24px 32px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
 <a href="#top" class="hand" style="font-size:36px;font-weight:700;text-decoration:none">mwewa su</a>
@@ -54,27 +63,27 @@ html{scroll-behavior:smooth}
 
 <header id="top" style="max-width:1200px;margin:0 auto;padding:48px 32px 40px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
 <div style="flex:1 1 560px;min-width:0">
-<p class="hand up" style="margin:0;font-size:30px;color:#285337;transform:rotate(-2deg);display:inline-block">hello there!</p>
-<h1 class="f up" style="margin:6px 0 0;font-size:clamp(60px,9vw,124px);line-height:.95;font-weight:400;letter-spacing:-1.5px;animation-delay:.1s">I'm Mwewa, and I <i style="background:linear-gradient(transparent 58%,#B4E33F 58%,#B4E33F 92%,transparent 92%);padding:0 .08em">build things.</i></h1>
+<p class="hand up" style="margin:0;font-size:30px;color:var(--ink);transform:rotate(-2deg);display:inline-block">hello there!</p>
+<h1 class="f up" style="margin:6px 0 0;font-size:clamp(60px,9vw,124px);line-height:.95;font-weight:400;letter-spacing:-1.5px;animation-delay:.1s">I'm Mwewa, and I <i style="background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .08em">build things.</i></h1>
 <p class="up" style="margin:26px 0 0;font-size:20px;line-height:1.6;max-width:560px;animation-delay:.2s">A consultancy, a social club, an app, a magazine, and archives that hold our stories. I'm a technologist and a writer who can't stop building, and this is where all of it lives.</p>
 <div class="up" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;animation-delay:.3s">
 <a href="#work" style="background:#B4E33F;color:#285337;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:700;font-size:19px">see what I'm making</a>
-<a href="#writing" style="border:2px solid #285337;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:700">read my writing</a>
+<a href="#writing" style="border:2px solid var(--ink);text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:700">read my writing</a>
 </div>
 </div>
 <div style="flex:1 1 360px;min-width:0;position:relative;height:470px" aria-hidden="true">
 <span class="sticker f" style="--r:-8deg;position:absolute;left:6%;top:0;background:#B4E33F;color:#285337;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic">a consultancy</span>
-<span class="sticker f" style="--r:4deg;position:absolute;right:0;top:19%;background:#D9D9D9;color:#285337;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-1.2s">a social club</span>
+<span class="sticker f" style="--r:4deg;position:absolute;right:0;top:19%;background:var(--soft);color:var(--ink);padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-1.2s">a social club</span>
 <span class="sticker f" style="--r:-3deg;position:absolute;left:34%;top:37%;background:#285337;color:#F5F5F5;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-2.4s">an app</span>
 <span class="sticker f" style="--r:9deg;position:absolute;left:0;top:50%;background:#B4E33F;color:#285337;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-3.6s">a magazine</span>
-<span class="sticker f" style="--r:-7deg;position:absolute;right:4%;top:57%;background:#FFFFFF;color:#285337;outline:2px solid #285337;outline-offset:-6px;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-0.6s">archives</span>
+<span class="sticker f" style="--r:-7deg;position:absolute;right:4%;top:57%;background:var(--card);color:var(--ink);outline:2px solid var(--ink);outline-offset:-6px;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-0.6s">archives</span>
 <span class="sticker f" style="--r:3deg;position:absolute;left:22%;top:80%;background:#285337;color:#F5F5F5;padding:22px 30px;border-radius:999px;font-size:30px;font-style:italic;animation-delay:-3s">a free toolkit</span>
 </div>
 </header>
 
 <section id="work" style="max-width:1200px;margin:0 auto;padding:80px 32px 24px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:34px">
-<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">Things I'm <i style="background:linear-gradient(transparent 58%,#B4E33F 58%,#B4E33F 92%,transparent 92%);padding:0 .08em">making</i></h2>
+<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">Things I'm <i style="background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .08em">making</i></h2>
 <div role="group" aria-label="Filter" style="display:flex;flex-wrap:wrap;gap:8px">
 <button class="flt wf" data-f="all" aria-pressed="true">everything</button><button class="flt wf" data-f="business" aria-pressed="false">business</button><button class="flt wf" data-f="community" aria-pressed="false">community</button><button class="flt wf" data-f="tech" aria-pressed="false">tech</button>
 </div>
@@ -85,9 +94,9 @@ html{scroll-behavior:smooth}
 <h3 class="f" style="margin:0;font-size:38px;line-height:1.02;font-weight:400">MS Consulting</h3>
 <p style="margin:0;font-size:15px;line-height:1.55">I help businesses fix how they serve their customers: the processes, tools and handovers behind every customer moment.</p>
 <p style="margin:0;font-size:13px;font-weight:700">Taking January 2027 bookings</p>
-<a href="https://msconsultscx.com" target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start;background:#F5F5F5;color:#285337;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">msconsultscx.com <span aria-hidden="true">→</span></a>
+<a href="https://msconsultscx.com" target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start;background:var(--bg);color:var(--ink);text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">msconsultscx.com <span aria-hidden="true">→</span></a>
 </article>
-<article class="tilt card" data-group="community" style="background:#D9D9D9;color:#285337;border-radius:6px;padding:34px;display:flex;flex-direction:column;gap:12px;min-height:370px;box-sizing:border-box;transform:rotate(1.5deg);box-shadow:0 10px 30px rgba(52,52,52,.12);outline:1.5px solid #285337;outline-offset:-12px">
+<article class="tilt card" data-group="community" style="background:var(--soft);color:var(--ink);border-radius:6px;padding:34px;display:flex;flex-direction:column;gap:12px;min-height:370px;box-sizing:border-box;transform:rotate(1.5deg);box-shadow:0 10px 30px rgba(52,52,52,.12);outline:1.5px solid var(--ink);outline-offset:-12px">
 <p class="hand" style="margin:0;font-size:24px">my social club</p>
 <h3 class="f" style="margin:0;font-size:38px;line-height:1.02;font-weight:400">Curious Bloomers</h3>
 <p style="margin:0;font-size:15px;line-height:1.55">A social club for women 18+, for women who never stopped growing. Dinners, brunches, and the monthly Curious Circle on Zoom.</p>
@@ -101,7 +110,7 @@ html{scroll-behavior:smooth}
 <p style="margin:0;font-size:13px;font-weight:700">First group trying it early 2027</p>
 <a href="#contact" style="margin-top:auto;align-self:flex-start;background:#285337;color:#B4E33F;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">follow along <span aria-hidden="true">→</span></a>
 </article>
-<article class="tilt card" data-group="tech" style="background:#FFFFFF;color:#285337;border-radius:6px;padding:34px;display:flex;flex-direction:column;gap:12px;min-height:370px;box-sizing:border-box;transform:rotate(2deg);box-shadow:0 10px 30px rgba(52,52,52,.12);outline:1.5px solid #B4E33F;outline-offset:-12px">
+<article class="tilt card" data-group="tech" style="background:var(--card);color:var(--ink);border-radius:6px;padding:34px;display:flex;flex-direction:column;gap:12px;min-height:370px;box-sizing:border-box;transform:rotate(2deg);box-shadow:0 10px 30px rgba(52,52,52,.12);outline:1.5px solid #B4E33F;outline-offset:-12px">
 <p class="hand" style="margin:0;font-size:24px">a free thing</p>
 <h3 class="f" style="margin:0;font-size:38px;line-height:1.02;font-weight:400">Toolkit Desk</h3>
 <p style="margin:0;font-size:15px;line-height:1.55">The tool stack I’d give a friend starting out, picked so any piece can be swapped later.</p>
@@ -114,51 +123,51 @@ html{scroll-behavior:smooth}
 
 <section id="events" style="max-width:1200px;margin:0 auto;padding:96px 32px 24px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:30px">
-<div><p class="hand" style="margin:0 0 4px;font-size:26px;color:#285337">come along</p>
-<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">What's <i style="background:linear-gradient(transparent 58%,#B4E33F 58%,#B4E33F 92%,transparent 92%);padding:0 .08em">on</i></h2></div>
+<div><p class="hand" style="margin:0 0 4px;font-size:26px;color:var(--ink)">come along</p>
+<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">What's <i style="background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .08em">on</i></h2></div>
 <div role="group" aria-label="Filter events" style="display:flex;flex-wrap:wrap;gap:8px">
 <button class="flt ef" data-f="all" aria-pressed="true">everything</button><button class="flt ef" data-f="ms" aria-pressed="false">MS Consulting</button><button class="flt ef" data-f="cb" aria-pressed="false">Curious Bloomers</button>
 </div>
 </div>
-<div style="background:#FFFFFF;border-radius:6px;padding:8px 32px;outline:1.5px solid #B4E33F;outline-offset:-10px;box-shadow:0 1px 0 rgba(0,0,0,.06)">
+<div style="background:var(--card);border-radius:6px;padding:8px 32px;outline:1.5px solid #B4E33F;outline-offset:-10px;box-shadow:0 1px 0 rgba(0,0,0,.06)">
 <div class="ev" data-date="2027-01-09" data-p="cb" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#B4E33F;color:#285337;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">JAN</span><span class="f" style="display:block;font-size:36px;line-height:1">9</span><span style="display:block;font-size:12px">Sat</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">2027: The Year of Audacity</p><p style="margin:0;font-size:14px">Vision board session · 11:00 · Lusaka, venue shared when you register</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">2027: The Year of Audacity</p><p style="margin:0;font-size:14px">Vision board session · 11:00 · Lusaka, venue shared when you register</p></div>
 <a href="https://www.curiousbloomers.com/calendar" target="_blank" rel="noopener" style="background:#B4E33F;color:#285337;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">register <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-01-20" data-p="ms" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#285337;color:#F5F5F5;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">JAN</span><span class="f" style="display:block;font-size:36px;line-height:1">20</span><span style="display:block;font-size:12px">Wed</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
 <a href="https://scheduler.zoom.us/mwewa-oyjlpe/cx-ops-reset" target="_blank" rel="noopener" style="background:#285337;color:#F5F5F5;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">book a seat <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-02-25" data-p="cb" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#B4E33F;color:#285337;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">FEB</span><span class="f" style="display:block;font-size:36px;line-height:1">25</span><span style="display:block;font-size:12px">Thu</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">Curious Circle</p><p style="margin:0;font-size:14px">Monthly circle on Zoom · 19:30 CAT</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">Curious Circle</p><p style="margin:0;font-size:14px">Monthly circle on Zoom · 19:30 CAT</p></div>
 <a href="https://www.curiousbloomers.com/calendar" target="_blank" rel="noopener" style="background:#B4E33F;color:#285337;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">join in <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-03-17" data-p="ms" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#285337;color:#F5F5F5;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">MAR</span><span class="f" style="display:block;font-size:36px;line-height:1">17</span><span style="display:block;font-size:12px">Wed</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
 <a href="https://scheduler.zoom.us/mwewa-oyjlpe/cx-ops-reset" target="_blank" rel="noopener" style="background:#285337;color:#F5F5F5;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">book a seat <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-03-20" data-p="cb" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#B4E33F;color:#285337;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">MAR</span><span class="f" style="display:block;font-size:36px;line-height:1">20</span><span style="display:block;font-size:12px">Sat</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">March Dinner</p><p style="margin:0;font-size:14px">Lusaka · interest list open</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">March Dinner</p><p style="margin:0;font-size:14px">Lusaka · interest list open</p></div>
 <a href="https://www.curiousbloomers.com/calendar" target="_blank" rel="noopener" style="background:#B4E33F;color:#285337;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">get on the list <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-06-10" data-p="cb" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#B4E33F;color:#285337;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">JUN</span><span class="f" style="display:block;font-size:36px;line-height:1">10</span><span style="display:block;font-size:12px">Thu</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">Brunch in Portimão</p><p style="margin:0;font-size:14px">Portimão, Portugal · interest list open</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">Curious Bloomers</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">Brunch in Portimão</p><p style="margin:0;font-size:14px">Portimão, Portugal · interest list open</p></div>
 <a href="https://www.curiousbloomers.com/calendar" target="_blank" rel="noopener" style="background:#B4E33F;color:#285337;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">get on the list <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-06-16" data-p="ms" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#285337;color:#F5F5F5;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">JUN</span><span class="f" style="display:block;font-size:36px;line-height:1">16</span><span style="display:block;font-size:12px">Wed</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
 <a href="https://scheduler.zoom.us/mwewa-oyjlpe/cx-ops-reset" target="_blank" rel="noopener" style="background:#285337;color:#F5F5F5;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">book a seat <span aria-hidden="true">↗</span></a>
 </div>
 <div class="ev" data-date="2027-09-22" data-p="ms" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:22px 0">
 <div style="width:84px;text-align:center;background:#285337;color:#F5F5F5;border-radius:6px;padding:10px 0 8px;flex:0 0 auto"><span style="display:block;font-size:13px;font-weight:700;letter-spacing:.08em">SEP</span><span class="f" style="display:block;font-size:36px;line-height:1">22</span><span style="display:block;font-size:12px">Wed</span></div>
-<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:#285337">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
+<div style="flex:1 1 300px;min-width:0"><p class="hand" style="margin:0;font-size:22px;color:var(--ink)">MS Consulting</p><p class="f" style="margin:2px 0 4px;font-size:28px;line-height:1.12">CX &amp; Ops Reset masterclass</p><p style="margin:0;font-size:14px">Live on Zoom · 19:00–21:00 CAT · paid seat</p></div>
 <a href="https://scheduler.zoom.us/mwewa-oyjlpe/cx-ops-reset" target="_blank" rel="noopener" style="background:#285337;color:#F5F5F5;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap">book a seat <span aria-hidden="true">↗</span></a>
 </div>
 
@@ -173,7 +182,7 @@ html{scroll-behavior:smooth}
 
 <section id="writing" style="max-width:1200px;margin:0 auto;padding:96px 32px 24px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:34px">
-<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">Things I've <i style="background:linear-gradient(transparent 58%,#B4E33F 58%,#B4E33F 92%,transparent 92%);padding:0 .08em">written</i></h2>
+<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">Things I've <i style="background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .08em">written</i></h2>
 <a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="font-weight:700">everything on Substack ↗</a>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:28px;align-items:stretch">
@@ -186,10 +195,10 @@ html{scroll-behavior:smooth}
 <a href="https://mwewa.substack.com/subscribe" target="_blank" rel="noopener" style="border:2px solid #F5F5F5;color:#F5F5F5;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:700;white-space:nowrap">subscribe</a>
 </div>
 </div>
-<div style="flex:1.4 1 460px;min-width:0;background:#FFFFFF;border-radius:6px;padding:8px 32px;outline:1.5px solid #B4E33F;outline-offset:-10px;box-shadow:0 1px 0 rgba(0,0,0,.06)">
-<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #B4E33F;text-decoration:none"><span class="hand" style="font-size:34px;color:#285337">01</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">On healing</span><span style="font-size:14px">notes from the slow work of getting well</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
-<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #B4E33F;text-decoration:none"><span class="hand" style="font-size:34px;color:#285337">02</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">Thoughts &amp; musings</span><span style="font-size:14px">whatever I can't stop turning over</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
-<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;text-decoration:none"><span class="hand" style="font-size:34px;color:#285337">03</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">Everything in between</span><span style="font-size:14px">the rest of it, as it comes</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
+<div style="flex:1.4 1 460px;min-width:0;background:var(--card);border-radius:6px;padding:8px 32px;outline:1.5px solid #B4E33F;outline-offset:-10px;box-shadow:0 1px 0 rgba(0,0,0,.06)">
+<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #B4E33F;text-decoration:none"><span class="hand" style="font-size:34px;color:var(--ink)">01</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">On healing</span><span style="font-size:14px">notes from the slow work of getting well</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
+<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid #B4E33F;text-decoration:none"><span class="hand" style="font-size:34px;color:var(--ink)">02</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">Thoughts &amp; musings</span><span style="font-size:14px">whatever I can't stop turning over</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
+<a href="https://mwewa.substack.com" target="_blank" rel="noopener" style="display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;text-decoration:none"><span class="hand" style="font-size:34px;color:var(--ink)">03</span><span><span class="f" style="display:block;font-size:28px;line-height:1.15">Everything in between</span><span style="font-size:14px">the rest of it, as it comes</span></span><span aria-hidden="true" style="font-size:22px">→</span></a>
 </div>
 </div>
 </section>
@@ -197,13 +206,13 @@ html{scroll-behavior:smooth}
 
 <section id="about" style="max-width:1200px;margin:0 auto;padding:96px 32px 24px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
 <div style="flex:0 0 330px;max-width:100%;position:relative">
-<div style="width:100%;aspect-ratio:4 / 5;background:#D9D9D9;border-radius:200px 200px 28px 28px;overflow:hidden;display:flex;align-items:flex-end"><img src="mwewa.webp" width="800" height="727" loading="lazy" alt="Mwewa Su, smiling" style="width:100%;height:92%;object-fit:cover;object-position:50% 0%;display:block"></div>
+<div style="width:100%;aspect-ratio:4 / 5;background:var(--frame);border-radius:200px 200px 28px 28px;overflow:hidden;display:flex;align-items:flex-end"><img src="mwewa.webp" width="800" height="727" loading="lazy" alt="Mwewa Su, smiling" style="width:100%;height:92%;object-fit:cover;object-position:50% 0%;display:block"></div>
 <span class="hand" style="position:absolute;right:-18px;bottom:22px;background:#B4E33F;color:#285337;padding:8px 16px;border-radius:12px;font-size:26px;transform:rotate(-6deg)">that's me!</span>
 </div>
 <div style="flex:1 1 460px;min-width:0">
-<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">A little <i style="background:linear-gradient(transparent 58%,#B4E33F 58%,#B4E33F 92%,transparent 92%);padding:0 .08em">about me</i></h2>
+<h2 class="f" style="margin:0;font-size:60px;line-height:1;font-weight:400">A little <i style="background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .08em">about me</i></h2>
 <p style="margin:22px 0 0;font-size:18px;line-height:1.65">I'm a technologist, strategist and writer. I love building things that outlast one person's memory: better systems for businesses, warm spaces for people to grow together, apps that solve everyday problems, like running a savings group, and archives that keep our stories safe.</p>
-<p class="hand" style="margin:28px 0 6px;font-size:30px;color:#285337">lately I've been…</p>
+<p class="hand" style="margin:28px 0 6px;font-size:30px;color:var(--ink)">lately I've been…</p>
 <ul style="margin:0;padding-left:20px;font-size:17px;line-height:1.9">
 <li>rediscovering my own roots and exploring home</li>
 <li>relaunching Curious Bloomers for the woman who needs it</li>
